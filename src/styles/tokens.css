@@ -1,28 +1,36 @@
-/* Design tokens — fill every value from Figma inspect before building screens.
-   Known from the read-only overview: white desktop screens, dark primary buttons,
-   green accents in bookings. Everything else is a placeholder until sign-in. */
+/* Design tokens from the PurpleMerit Figma inventory.
+   Exact where the inventory gives exact values (auth card), estimated elsewhere. */
 :root {
-  --color-bg: #ffffff;
-  --color-surface: #ffffff;
-  --color-text: #111111;
-  --color-text-muted: #666666;
-  --color-primary: #111111;        /* dark primary button — confirm exact hex */
-  --color-primary-text: #ffffff;
-  --color-accent: #16a34a;         /* bookings green — confirm exact hex */
-  --color-border: #e5e7eb;
-  --color-error: #dc2626;
-  --color-success: #16a34a;
-
-  --font-family: Inter, system-ui, sans-serif; /* confirm from Figma */
-  --font-size-base: 16px;
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-6: 24px;
-  --space-8: 32px;
-  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --sidebar-bg: #f8f9fa;
+  --text: #111111;
+  --text-2: #3c4043;
+  --muted: #5f6368;
+  --faint: #80868b;
+  --primary: #111111;
+  --primary-hover: #2b2b2b;
+  --disabled-bg: #e8eaed;
+  --disabled-text: #9aa0a6;
+  --border: #dadce0;
+  --border-soft: #e8eaed;
+  --auth-border: #e2e0e6;
+  --error: #d93025;
+  --error-bg: #fce8e6;
+  --green: #137333;
+  --green-bg: #e6f4ea;
+  --green-accent: #2e9260;
+  --amber: #b06000;
+  --amber-bg: #fef7e0;
+  --purple: #5a3df0;
+  --purple-hover: #4a30d8;
+  --gray-chip-bg: #f1f3f4;
+  --font: "Inter", system-ui, -apple-system, sans-serif;
+  --radius-input: 8px;
+  --radius-btn: 8px;
+  --radius-card: 16px;
+  --radius-auth: 24px;
+  --shadow-auth: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-card: 0 1px 3px rgba(60, 64, 67, 0.08), 0 4px 16px rgba(60, 64, 67, 0.06);
+  --shadow-pop: 0 8px 32px rgba(0, 0, 0, 0.16);
 }
